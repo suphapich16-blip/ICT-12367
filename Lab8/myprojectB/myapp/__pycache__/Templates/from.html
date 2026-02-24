@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>แบบฟอร์มบันทึกข้อมูลประชากร</title>
+{% endblock %}
+
+{% block content %}
+
+<h2>สร้างแบบฟอร์มบันทึกข้อมูลประชากร</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    
+    <div>
+        <label>ชื่อประชากร</label>
+        <input type="text" name="name">
+    </div>
+
+    <div>
+        <label>อายุ</label>
+        <input type="number" name="age">
+    </div>
+
+    <button type="submit">ลงทะเบียน</button>
+</form>
+
+{% endblock %}
